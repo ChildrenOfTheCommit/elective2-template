@@ -1,0 +1,66 @@
+# Python
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Static Files (if collected)
+staticfiles/
+
+# Migrations (optional - usually KEEP migrations)
+*/migrations/*
+!*/migrations/**init**.py
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Type Checkers / Linters
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Docker (optional)
+docker-compose.override.yml
+
+# Node (if frontend inside same repo)
+node_modules/
+
+# VS Code Workspace
+*.code-workspace
